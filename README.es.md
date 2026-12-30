@@ -39,6 +39,10 @@ Selecciona la imagen siguiente para consultar la insignia original en Credly.
 
 - [KCCS Knowledge of Cybersecurity Skills — Mossé Cybersecurity Institute](https://students.mosse-institute.com/knowledge-test/CwLmPjf2GImtJzeszhxJ) — evidencia original de la evaluación.
 
+## Atribución de los emisores
+
+Estos registros documentan mi propia formación y mis evaluaciones. Los nombres, marcas, diseños de insignias y certificados que se muestran o enlazan son materiales de sus emisores; no reivindico su titularidad. Su inclusión no implica respaldo de los emisores ni concede autorización para reutilizarlos.
+
 ## Portfolio relacionado
 
 [Consulta todas las evidencias de formación y certificaciones](https://jimblogic.github.io/certifications/).
