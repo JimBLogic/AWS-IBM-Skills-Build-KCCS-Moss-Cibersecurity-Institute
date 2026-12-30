@@ -41,4 +41,4 @@ Selecciona la imagen siguiente para consultar la insignia original en Credly.
 
 ## Portfolio relacionado
 
-[Consulta todas las evidencias de formación y certificaciones](https://jimblogic.github.io/#certifications).
+[Consulta todas las evidencias de formación y certificaciones](https://jimblogic.github.io/certifications/).

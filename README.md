@@ -41,4 +41,4 @@ Open the original Credly badge by selecting the image below.
 
 ## Related portfolio
 
-[View the full certifications and learning journey](https://jimblogic.github.io/#certifications).
+[View the full certifications and learning journey](https://jimblogic.github.io/certifications/).
