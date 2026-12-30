@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="title description" xml:lang="es">
+  <title id="title">Mapa de evidencias de formación</title>
+  <desc id="description">Tres caminos; consulta los enlaces originales en el README.</desc>
+  <rect width="900" height="250" rx="18" fill="#101827"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <text x="24" y="35" fill="#f3f6fa" font-size="24" font-weight="700">Mapa de evidencias de formación</text>
+  <text x="24" y="59" fill="#c4d2e4" font-size="14">Tres caminos; consulta los enlaces originales en el README.</text>
+  <rect x="24" y="78" width="272" height="112" rx="14" fill="#192638" stroke="#394a61"/>
+  <rect x="40" y="92" width="4" height="84" rx="2" fill="#58a6ff"/>
+  <text x="54" y="109" fill="#9accff" font-size="12" font-weight="700" letter-spacing="0.5">01  NUBE</text>
+  <text x="54" y="139" fill="#f3f6fa" font-size="20" font-weight="700">AWS SimuLearn</text>
+  <text x="54" y="163" fill="#c4d2e4" font-size="14">Insignia de formación</text>
+  <rect x="314" y="78" width="272" height="112" rx="14" fill="#192638" stroke="#394a61"/>
+  <rect x="330" y="92" width="4" height="84" rx="2" fill="#58a6ff"/>
+  <text x="344" y="109" fill="#9accff" font-size="12" font-weight="700" letter-spacing="0.5">02  PROGRAMACIÓN</text>
+  <text x="344" y="139" fill="#f3f6fa" font-size="20" font-weight="700">IBM SkillsBuild</text>
+  <text x="344" y="163" fill="#c4d2e4" font-size="14">PDF e insignia</text>
+  <rect x="604" y="78" width="272" height="112" rx="14" fill="#192638" stroke="#394a61"/>
+  <rect x="620" y="92" width="4" height="84" rx="2" fill="#58a6ff"/>
+  <text x="634" y="109" fill="#9accff" font-size="12" font-weight="700" letter-spacing="0.5">03  CIBERSEGURIDAD</text>
+  <text x="634" y="139" fill="#f3f6fa" font-size="20" font-weight="700">Mossé (MCSI)</text>
+  <text x="634" y="163" fill="#c4d2e4" font-size="14">Evaluación de conocimientos</text>
+  <text x="24" y="222" fill="#c4d2e4" font-size="13">Formación y evaluaciones; no equivalen a certificaciones profesionales.</text>
+  </g>
+</svg>
