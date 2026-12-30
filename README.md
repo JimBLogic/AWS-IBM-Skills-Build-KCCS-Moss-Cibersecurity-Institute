@@ -39,6 +39,10 @@ Open the original Credly badge by selecting the image below.
 
 - [KCCS Knowledge of Cybersecurity Skills - Mossé Cybersecurity Institute](https://students.mosse-institute.com/knowledge-test/CwLmPjf2GImtJzeszhxJ) — original assessment evidence.
 
+## Issuer attribution
+
+These records document my own learning and assessments. The names, marks, badge artwork and certificate designs shown or linked are third-party issuer materials; I do not claim ownership of them. Their inclusion does not imply endorsement or grant permission to reuse them.
+
 ## Related portfolio
 
 [View the full certifications and learning journey](https://jimblogic.github.io/certifications/).
